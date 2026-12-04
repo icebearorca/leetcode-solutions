@@ -1,0 +1,38 @@
+# Compiled C++ binaries and objects
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.lo
+*.slo
+*.so
+*.dylib
+*.dll
+*.lib
+*.a
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.dSYM/
+a.out
+build/
+cmake-build-*/
+
+# Secrets and local environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
