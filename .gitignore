@@ -26,6 +26,10 @@ cmake-build-*/
 *.pem
 *.key
 
+# Python cache (for stats README updater)
+__pycache__/
+*.py[cod]
+
 # Editor and OS files
 .vscode/
 .idea/
